@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #009c3b 0%, #dffd00 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.app-copa {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #002776;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+h3 {
+    text-align: left;
+    color: #009c3b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.campo-grupo {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #009c3b;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 5px #002776;
+}
+
+button {
+    background-color: #002776;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #001a53;
+    transform: scale(1.05);
+}
+
+/* Estilo da Lista de Escalados */
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+li {
+    background: #f0f7f3;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border-left: 5px solid #dffd00;
+    font-weight: bold;
+    color: #002776;
+}
